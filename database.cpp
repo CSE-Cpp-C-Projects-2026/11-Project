@@ -1,12 +1,13 @@
 #ifndef DATABASE_CPP
 #define DATABASE_CPP
 
-#include "Farmer.cpp"
-#include "Buyer.cpp"
-#include "Produce.cpp"
-#include "Lot.cpp"
-#include "Order.cpp"
-#include "Invoice.cpp"
+#include "farmer.cpp"
+#include "buyer.cpp"
+#include "produce.cpp"
+#include "lot.cpp"
+#include "order.cpp"
+
+#include "invoice.cpp"
 
 struct Database {
     Repository<Farmer>  farmers;
