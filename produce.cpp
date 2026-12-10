@@ -53,7 +53,7 @@ public:
     Produce& setCrop(const string& c) { requireText("Crop name", c); cropName = trim(c); return *this; }
     Produce& setCertRef(const string& c) { requireText("Certification reference", c); certRef = trim(c); return *this; }
     Produce& setGrade(char g) { grade = checkGrade(g); return *this; }
-    Produce& setUnit(const string& u) { unit = normalizeUnit(u); return *this; }
+    Produce& setUnit(const string& u) { unit = normalizeUnit(u); return *this; }-+
     Produce& setHarvestDate(const string& d) { checkHarvest(d); harvestDate = d; return *this; }
     Produce& setPrice(double p) { requireRange("Price", p, 0.01, MAX_PRICE); price = p; return *this; }
 
