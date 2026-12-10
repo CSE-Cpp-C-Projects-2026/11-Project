@@ -1,7 +1,7 @@
 #ifndef REPORT_CPP
 #define REPORT_CPP
 
-#include "Database.cpp"
+#include "database.cpp"
 
 class Report {
     static const char* line() { return "-----------------------------------------------------------------------------------------\n"; }
