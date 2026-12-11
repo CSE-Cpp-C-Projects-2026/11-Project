@@ -1882,4 +1882,8 @@ int main() {
     }
     saveAllData();
     return 0;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 72f84b0bcda03b7a64a3d37f16d5e3a26e7d45b3
