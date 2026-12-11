@@ -1,7 +1,7 @@
 #ifndef BUYER_CPP
 #define BUYER_CPP
 
-#include "Person.cpp"
+#include "person.cpp"
 
 class Buyer : public Person {
     string type;                    
